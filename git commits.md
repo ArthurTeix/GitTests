@@ -165,13 +165,13 @@ ci: add github actions workflow
 
 ### ✔️ Seja direto
 
-❌ errado:
+❌ errado
 
 ```
 feat: coisa nova
 ```
 
-✅ certo:
+✅ certo
 
 ```
 feat: add IMC calculation feature
