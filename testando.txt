@@ -4,3 +4,5 @@ para ver sua resposta
 agora vou testar subir apenas um arquivo com o git add
 
 vou testar o checkout e guardar esse texto
+
+tudo isso aqui, está apenas na branch de teste que acabei de criar
